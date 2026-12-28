@@ -45,7 +45,7 @@ A capacity monitoring case study exploring incremental extraction, warehouse loa
 
 **Highlights:** Capacity utilization, workload consumption, workspace adoption, historical reporting.
 
-[View repository](https://github.com/Minhphan0302/fabric-capacity-metric-extraction-and-monitoring)
+[View repository](https://github.com/Minhphan0302/fabric-capacity-metric-extraction-and-monitoring) · [Explore live demo](https://minhphan0302.github.io/fabric-capacity-metric-extraction-and-monitoring/)
 
 ### 🔐 03. Fabric Embedded Analytics Application
 
@@ -53,7 +53,7 @@ An enterprise-inspired analytics application demonstrating embedded reporting pa
 
 **Highlights:** Role-based report permissions, synchronization workflows, session management, interactive business dashboards.
 
-[View repository](https://github.com/Minhphan0302/fabric-embedded-analytics-application)
+[View repository](https://github.com/Minhphan0302/fabric-embedded-analytics-application) · [Explore live demo](https://minhphan0302.github.io/fabric-embedded-analytics-application/)
 
 ### 🔄 04. Fabric Mirroring Monitor
 
@@ -61,7 +61,7 @@ A DataOps monitoring portfolio project focused on Microsoft Fabric Mirrored Data
 
 **Highlights:** Replication monitoring, operational visibility, issue detection, simulated remediation workflows.
 
-[View repository](https://github.com/Minhphan0302/fabric-mirroring-monitor)
+[View repository](https://github.com/Minhphan0302/fabric-mirroring-monitor) · [Explore live demo](https://minhphan0302.github.io/fabric-mirroring-monitor/)
 
 > Portfolio demonstrations use synthetic data and simulated controls where applicable. See each repository for implementation details, architecture, validation, limitations, and available demos.
 
