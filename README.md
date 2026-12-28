@@ -1,3 +1,4 @@
+
 # Hi, I'm Minh Phan 👋
 
 **Business Intelligence · Data Analytics · Data Engineering**
@@ -14,7 +15,6 @@ My current portfolio focuses on Microsoft Fabric, Power BI, financial analytics,
 ![Power BI](https://img.shields.io/badge/Power_BI-Analytics-F2C811?style=flat-square)
 ![SQL](https://img.shields.io/badge/SQL-Database-CC2927?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![DAX](https://img.shields.io/badge/DAX-Semantic_Model-E6A700?style=flat-square)
 ![Power Query](https://img.shields.io/badge/Power_Query-M-217346?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -31,7 +31,7 @@ My current portfolio focuses on Microsoft Fabric, Power BI, financial analytics,
 
 ## 🚀 Featured Projects
 
-### 01 — Finance Data Integration & Analytics
+### 💰 01. Finance Data Integration & Analytics
 
 An end-to-end financial BI case study covering transformation pipelines, dimensional modeling, representative DAX logic, financial performance analysis, and executive business insights.
 
@@ -39,7 +39,7 @@ An end-to-end financial BI case study covering transformation pipelines, dimensi
 
 [View repository](https://github.com/Minhphan0302/fabric-finance-data-integration-and-analytics) · [Explore live demo](https://minhphan0302.github.io/fabric-finance-data-integration-and-analytics/)
 
-### 02 — Microsoft Fabric Capacity Monitoring
+### 📊 02. Microsoft Fabric Capacity Monitoring
 
 A capacity monitoring case study exploring incremental extraction, warehouse loading, semantic modeling, and interactive operational analytics.
 
@@ -47,7 +47,7 @@ A capacity monitoring case study exploring incremental extraction, warehouse loa
 
 [View repository](https://github.com/Minhphan0302/fabric-capacity-metric-extraction-and-monitoring)
 
-### 03 — Fabric Embedded Analytics Application
+### 🔐 03. Fabric Embedded Analytics Application
 
 An enterprise-inspired analytics application demonstrating embedded reporting patterns and centralized report access management.
 
@@ -55,7 +55,7 @@ An enterprise-inspired analytics application demonstrating embedded reporting pa
 
 [View repository](https://github.com/Minhphan0302/fabric-embedded-analytics-application)
 
-### 04 — Fabric Mirroring Monitor
+### 🔄 04. Fabric Mirroring Monitor
 
 A DataOps monitoring portfolio project focused on Microsoft Fabric Mirrored Databases and simulated operational remediation.
 
@@ -73,13 +73,13 @@ A DataOps monitoring portfolio project focused on Microsoft Fabric Mirrored Data
 
 ## 🚀 Future Projects
 
-I am open to taking on new data projects, with a focus on building end-to-end solutions that connect data engineering, data science, applied AI, and business intelligence to solve real-world business problems.
+I am open to new career opportunities and taking on new data projects, with a focus on building end-to-end solutions that connect data engineering, data science, applied AI, and business intelligence to solve real-world business problems.
 
 ## 📬 Let's Connect
 
-- [LinkedIn — Minh Phan](https://www.linkedin.com/in/minh-phan-b5b272203/)
+- [LinkedIn - Minh Phan](https://www.linkedin.com/in/minh-phan-b5b272203/)
 - [GitHub repositories](https://github.com/Minhphan0302?tab=repositories)
 
 ---
 
-*Always learning, building, and exploring what data can do.*
+*Exploring what data can do.*
